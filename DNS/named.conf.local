@@ -1,0 +1,10 @@
+
+zone "redes.com" {
+    type master;
+    file "/etc/bind/db.redes.com";
+};
+
+zone "33.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/db.192";
+};
